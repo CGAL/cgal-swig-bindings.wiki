@@ -2,7 +2,7 @@ The CGAL Bindings project allows to use some packages of  [CGAL](http://www.cgal
 
 <font color='red'>This project is still experimental and more packages will be added.</font>
 
-Use the [issue tracker](http://code.google.com/p/cgal-bindings/issues/list) for feature requests and bug reports. Feedback is also welcome on our [discussion group](http://groups.google.com/group/cgal-bindings-discuss).
+Use the [issue tracker](https://github.com/CGAL/cgal-swig-bindings/issues) for feature requests and bug reports. Feedback is also welcome on our [discussion group](http://groups.google.com/group/cgal-bindings-discuss).
 
 A collection of documentation pages you can find on the wiki:
   * Pages for users of bindings:
