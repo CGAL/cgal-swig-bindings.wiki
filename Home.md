@@ -6,14 +6,14 @@ Use the [issue tracker](https://github.com/CGAL/cgal-swig-bindings/issues) for f
 
 A collection of documentation pages you can find on the wiki:
   * Pages for users of bindings:
-    * [Available CGAL Packages](Package_wrappers_available.md)
-    * [Installation Instructions](Installation.md)
-    * [Mappings of Types and Functions](Mapping.md)
-    * [Examples](BindingsExamples.md)
-    * [History](History.md)
+    * [Available CGAL Packages](Package_wrappers_available)
+    * [Installation Instructions](Installation)
+    * [Mappings of Types and Functions](Mapping)
+    * [Examples](BindingsExamples)
+    * [History](History)
   * Pages for developers of bindings:
-    * [How Packages are Organized](Package_organization.md)
-    * [How to Define New Packages](User_package.md)
+    * [How Packages are Organized](Package_organization)
+    * [How to Define New Packages](User_package)
 
 This project is distributed under the [Boost Software License, Version 1.0](http://www.boost.org/LICENSE_1_0.txt). Note that you need to comply with the [license](http://www.cgal.org/license.html) of CGAL for any usage of the bindings.
 
