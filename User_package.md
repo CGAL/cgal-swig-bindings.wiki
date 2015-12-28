@@ -5,22 +5,22 @@ The directory `User_packages` is meant to host packages that are specifically wr
 
 Here is a step-by-step guide on how to create your own package. In this example, we create a package called `Dummy`.
 
-  1. Create a directory in `CGAL_BINDINGS_ROOT/SWIG_CGAL/User_packages` with the name of your wrapper. Note that if you want your package to be in another SCM repository, a symbolic link to a directory can be used instead.
+  1 - Create a directory in `CGAL_BINDINGS_ROOT/SWIG_CGAL/User_packages` with the name of your wrapper. Note that if you want your package to be in another SCM repository, a symbolic link to a directory can be used instead.
 ```
    > cd cgal-bindings
    > mkdir SWIG_CGAL/User_packages/Dummy
 ```
-  1. Create the package `CMakeLists.txt` with the CMake macros indicating for which language the bindings should be generated.
+  2 - Create the package `CMakeLists.txt` with the CMake macros indicating for which language the bindings should be generated.
 ```
 > cat SWIG_CGAL/User_packages/Dummy/CMakeLists.txt
      ADD_SWIG_CGAL_JAVA_MODULE  (Dummy)
      ADD_SWIG_CGAL_PYTHON_MODULE  (Dummy)
 ```
-  1. Create the SWIG interface file for your wrapper in the newly created directory, with the same named but prefixed with `CGAL_`.
+  3 - Create the SWIG interface file for your wrapper in the newly created directory, with the same named but prefixed with `CGAL_`.
 ```
    > touch SWIG_CGAL/User_packages/My_wrapper/CGAL_My_wrapper.i
 ```
-> In this example, we suppose that we want to define a global function that modifies a Polyhedron\_3.
+In this example, we suppose that we want to define a global function that modifies a `Polyhedron_3`.
 ```
 > cat -n SWIG_CGAL/User_packages/My_wrapper/CGAL_My_wrapper.i
      1	%module CGAL_Dummy
@@ -53,13 +53,13 @@ Here is a step-by-step guide on how to create your own package. In this example,
     28	%}
 
 ```
-> > Comments:
-      * `%module` declares the name of the SWIG module (the package name)
-      * line 3 to 5 are import of SWIG and C++ macros. See [this page](Package_organization.md) for more details.
-      * `%import "SWIG_CGAL/Polyhedron_3/CGAL_Polyhedron_3.i"` import in SWIG all classes that have been exposed to the target language in the package `Polyhedron_3`. The `C++` style include enclosed in the `%{ %}` block is for the generated wrapper to have access to `C++` types used when wrapping the package `Polyhedron_3`.
-      * `SWIG_CGAL_import_Polyhedron_3_SWIG_wrapper` is a call to a SWIG macro that is imported from `CGAL_Polyhedron_3.i`. It makes the identifier `Polyhedron_3_SWIG_wrapper` representing the exposed class `Polyhedron_3` of target languages. That way you don't need to know about the template instantiation of the Polyhedron wrapper, but simply use `Polyhedron_3_SWIG_wrapper`. This is working for any classes exposed in target languages. If a class `Foo` is exposed, then the macro `SWIG_CGAL_import_Foo_3_SWIG_wrapper` is available and defines `Foo_3_SWIG_wrapper`. If the type need to be used inside a typemap, the following SWIG macro `Foo_3_SWIG_wrapper_for_typemap` is also defined after the import of the interface file.
-      * The `%pragma` instructions are to place imports specific to Java, so that the class Polyhedron\_3 is known.
-      * the `C++` code behind the exposed function `modify_polyhedron` is the one enclosed in the last `%{ %}` block. The `%inline` key word is saying to SWIG to parse the code in the `%{ %}` block and expose what is inside. Note that if you want to put the code in the file "impl.h", you could alternatively add:
+**Comments**:
+ * `%module` declares the name of the SWIG module (the package name)
+ * line 3 to 5 are import of SWIG and C++ macros. See [this page](Package_organization.md) for more details.
+ * `%import "SWIG_CGAL/Polyhedron_3/CGAL_Polyhedron_3.i"` import in SWIG all classes that have been exposed to the target language in the package `Polyhedron_3`. The `C++` style include enclosed in the `%{ %}` block is for the generated wrapper to have access to `C++` types used when wrapping the package `Polyhedron_3`.
+ * `SWIG_CGAL_import_Polyhedron_3_SWIG_wrapper` is a call to a SWIG macro that is imported from `CGAL_Polyhedron_3.i`. It makes the identifier `Polyhedron_3_SWIG_wrapper` representing the exposed class `Polyhedron_3` of target languages. That way you don't need to know about the template instantiation of the Polyhedron wrapper, but simply use `Polyhedron_3_SWIG_wrapper`. This is working for any classes exposed in target languages. If a class `Foo` is exposed, then the macro `SWIG_CGAL_import_Foo_3_SWIG_wrapper` is available and defines `Foo_3_SWIG_wrapper`. If the type need to be used inside a typemap, the following SWIG macro `Foo_3_SWIG_wrapper_for_typemap` is also defined after the import of the interface file.
+ * The `%pragma` instructions are to place imports specific to Java, so that the class Polyhedron\_3 is known.
+ * the `C++` code behind the exposed function `modify_polyhedron` is the one enclosed in the last `%{ %}` block. The `%inline` key word is saying to SWIG to parse the code in the `%{ %}` block and expose what is inside. Note that if you want to put the code in the file "impl.h", you could alternatively add:
 ```
 %include "SWIG_CGAL/User_packages/Dummy/impl.h" //this one is for SWIG
 %{
