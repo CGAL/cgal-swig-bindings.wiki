@@ -29,21 +29,19 @@ import CGAL.Kernel.Point_3;
 import CGAL.Kernel.Segment_3;
 import CGAL.Kernel.CGAL_Kernel;
 import CGAL.Kernel.Object;
-
 ....
-
 Segment_3 seg1=new Segment_3(new Point_3(-1,0,0),new Point_3(1,0,0));
 Segment_3 seg2=new Segment_3(new Point_3(0,1,0),new Point_3(0,-1,0));
 Object obj=CGAL_Kernel.intersection(seg1,seg2);
 assert obj.is_Point_3();
 System.out.println(obj.get_Point_3());
 ```
+
 > Example in Python:
 ```
 from CGAL import CGAL_Kernel
 from CGAL.CGAL_Kernel import Point_2
 from CGAL.CGAL_Kernel import Triangle_2
-
 t1=Triangle_2(Point_2(0,0),Point_2(1,0),Point_2(0,1))
 t2=Triangle_2(Point_2(1,1),Point_2(1,0),Point_2(0,1))
 object = CGAL_Kernel.intersection(t1,t2)
@@ -84,6 +82,7 @@ Point_3 c = s.center();
 //or
 s.center(c);
 ```
+
 ## Nested Iterators ##
 _Pseudo-nested_ iterator on objects of type `ObjectA` is both iterator over `ObjectA` and iterable range of `ObjectA` (that is to say these classes `implements   Iterable<ObjectA>, Iterator<ObjectA>`).
 > Example:
@@ -98,6 +97,7 @@ Point_2 p=points.next();
 //do something
 }
 ```
+
 ## Nested Iterators Optimization ##
 For efficiency reason, each _pseudo-nested_ iterator on objects of type `ObjectA` uses a private internal member `ObjectA objectInstance` that is returned by the method `ObjectA next()`. When `next()` is called,`objectInstance`. This implies that to keep a copy of a given object during iteration, a deep copy must be done by calling `ObjectA ObjectA.clone()` or `void  ObjectA.clone(ObjectA)`. Note that the method `ObjectA slow_next()` makes such a deep copy of the next element.
 > Example:
@@ -112,6 +112,7 @@ for (Point_2 p : delaunay_triangulation.points() )
 //the 10th point need to be cloned to be correct
 System.out.print(escaped);
 ```
+
 ## Output Iterators ##
 Output iterator expecting object of type `ObjectA` is mapped to `Collection<ObjectA>` from `java.util`.
 > Example:
@@ -123,6 +124,7 @@ Constrained_Delaunay_triangulation_2_Vertex_handle v=XXX;
 //collect all constrained edges incident to a vertex
 cdt2.incident_constraints(v,edge_list);
 ```
+
 ## Input Iterators ##
 Input iterator range of object of type `ObjectA` is mapped to `Iterator<ObjectA>`.
 > Example:
@@ -198,6 +200,7 @@ dt2=CGAL_Triangulation_2.Delaunay_triangulation_2()
 for v in dt2.finite_vertices():
   print v.point()
 ```
+
 ## Output Iterators ##
 Output iterators are mapped to Python list.
 > Example:
@@ -208,6 +211,7 @@ v=CGAL_Triangulation_2.Constrained_Delaunay_triangulation_2_Vertex_handle()
 //collect all constrained edges incident to a vertex
 cdt2.incident_constraints(v,edges);
 ```
+
 ## Input Iterators ##
 Input iterators are mapped to Python iterators and iterable container.
 > Example:
