@@ -21,3 +21,4 @@ Currently we provide wrappers for the following CGAL packages:
   * [Halfedge Data Structures](http://www.cgal.org/Manual/latest/doc_html/cgal_manual/HalfedgeDS/Chapter_main.html)
   * [Point Set Processing](http://www.cgal.org/Manual/latest/doc_html/cgal_manual/Point_set_processing_3/Chapter_main.html)
   * [Intersecting Sequences of dD Iso-oriented Boxes](http://doc.cgal.org/latest/Box_intersection_d/index.html#Chapter_Intersecting_Sequences_of_dD_Iso-oriented_Boxes)
+  * [Polygon Mesh Processing](http://doc.cgal.org/latest/Polygon_mesh_processing)
