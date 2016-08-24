@@ -13,19 +13,12 @@
     1. Choose between in-source and out-of-source build:
 > > > An _in-source_ build indicates the fact that the CGAL bindings are compiled from the root of the project (that is to say from `CGAL_BINDINGS_ROOT`). In that case all temporary files are generated in the source tree. This prevents building the cgal bindings with different compiler options for example. An _out-of-source_ build indicates the fact that the CGAL bindings are compiled from a dedicated directory (for example `CGAL_BINDINGS_ROOT/build/CGAL-3.9_release`). This type of build allows several different builds.
     1. cmake options:
-    * CGAL\_DIR
-> > > Path to the file CGALConfig.cmake created when installing/compiling CGAL.
-> > > For Debian and Ubunto packages, it is `/usr/lib/CGAL` for example.
-    * `BUILD_JAVA = [ON/OFF]`:
-> > > States whether Java bindings should be generated. The default value is `ON`.
-    * `BUILD_PYTHON = [ON/OFF]`:
-> > > States whether Python bindings should be generated. The default value is `ON`.
-    * `JAVA_OUTDIR_PREFIX`:
-> > > Java specific files output directory prefix; Java files and libraries will be respectively generated into `JAVA_OUTDIR_PREFIX/CGAL` and `JAVA_OUTDIR_PREFIX/lib` directories. The default is `CURRENT_PATH/build-java`.
-    * `PYTHON_OUTDIR_PREFIX`:
-> > > Python specific files output directory prefix; Python files and libraries will be generated into `PYTHON_OUTDIR_PREFIX/CGAL` directory. The default is `CURRENT_PATH/build-python`.
-    * `COMMON_LIBRARIES_PATH`:
-> > > Path where libraries common to all target languages are generated. The default is `CURRENT_PATH/lib`.
+    * `CGAL\_DIR`: Path to the file CGALConfig.cmake created when installing/compiling CGAL. For Debian and Ubuntu packages, it is `/usr/lib/CGAL` for example.
+    * `BUILD_JAVA = [ON/OFF]`: States whether Java bindings should be generated. The default value is `ON`.
+    * `BUILD_PYTHON = [ON/OFF]`: States whether Python bindings should be generated. The default value is `ON`.
+    * `JAVA_OUTDIR_PREFIX`: Java specific files output directory prefix; Java files and libraries will be respectively generated into `JAVA_OUTDIR_PREFIX/CGAL` and `JAVA_OUTDIR_PREFIX/lib` directories. The default is `CURRENT_PATH/build-java`.
+    * `PYTHON_OUTDIR_PREFIX`: Python specific files output directory prefix; Python files and libraries will be generated into `PYTHON_OUTDIR_PREFIX/CGAL` directory. The default is `CURRENT_PATH/build-python`.
+    * `COMMON_LIBRARIES_PATH`: Path where libraries common to all target languages are generated. The default is `CURRENT_PATH/lib`.
   1. If the cmake configuration step went fine, it only remains to compile.
 
 **Full example:**
