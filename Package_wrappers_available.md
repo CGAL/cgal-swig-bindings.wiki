@@ -23,3 +23,4 @@ Currently we provide wrappers for the following CGAL packages:
   * [Intersecting Sequences of dD Iso-oriented Boxes](http://doc.cgal.org/latest/Box_intersection_d/index.html#Chapter_Intersecting_Sequences_of_dD_Iso-oriented_Boxes)
   * [Polygon Mesh Processing](http://doc.cgal.org/latest/Polygon_mesh_processing)
   * [2D Polyline Simplification](http://doc.cgal.org/latest/Polyline_simplification_2)
+  * [Advancing Front Surface Reconstruction](http://doc.cgal.org/latest/Advancing_front_surface_reconstruction)
