@@ -21,7 +21,7 @@
 **Full example:**
 ```
 > git clone https://github.com/cgal/cgal-swig-bindings
-> cd cgal-bindings
+> cd cgal-swig-bindings
 > mkdir build/CGAL-3.9_release -p
 > cd build/CGAL-3.9_release
 > cmake -DCGAL_DIR=/usr/lib/CGAL -DBUILD_PYTHON=OFF -DJAVA_OUTDIR_PREFIX=../../examples/java ../..
