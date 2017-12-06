@@ -10,6 +10,7 @@ Currently we provide wrappers for the following CGAL packages:
   * [3D Triangulations](http://www.cgal.org/Pkg/Triangulation3)
   * [2D Alpha Shapes](http://www.cgal.org/Pkg/AlphaShape2)
   * [2D Convex Hulls and Extreme Points](http://www.cgal.org/Pkg/ConvexHull2)
+  * [3D Convex Hulls](http://www.cgal.org/Pkg/ConvexHull3)
   * [dD Spatial Searching](http://www.cgal.org/Pkg/SpatialSearchingD) (only for 2D and 3D cases)
   * [3D Fast Intersection and Distance Computation (AABB Tree)](http://www.cgal.org/Pkg/AABB_tree)
   * [3D Polyhedral Surfaces](http://www.cgal.org/Pkg/Polyhedron)
