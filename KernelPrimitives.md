@@ -39,3 +39,7 @@ On this page we give a list of types and functions (mostly from the Kernel) for 
   * [determinant](http://www.cgal.org/Manual/latest/doc_html/cgal_manual/Kernel_23_ref/Function_determinant.html)
   * [cross\_product](http://www.cgal.org/Manual/latest/doc_html/cgal_manual/Kernel_23_ref/Function_cross_product.html)
   * [area](http://www.cgal.org/Manual/latest/doc_html/cgal_manual/Kernel_23_ref/Function_area.html)
+  * [collinear](http://doc.cgal.org/latest/Kernel_23/group__collinear__grp.html)
+  * [left_turn](https://doc.cgal.org/latest/Kernel_23/group__left__turn__grp.html)
+  * [right_turn](https://doc.cgal.org/latest/Kernel_23/group__right__turn__grp.html)
+  * [orientation](https://doc.cgal.org/latest/Kernel_23/group__orientation__grp.html)
