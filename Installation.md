@@ -1,5 +1,6 @@
 # Prerequisites #
-  * [CGAL](http://www.cgal.org) version 4.0 or newer, check-out the [CGAL installation manual pages](http://www.cgal.org/Manual/latest/doc_html/installation_manual/contents.html) for more details.
+  * [CGAL](http://www.cgal.org) version 5.0 or newer, check-out the [CGAL installation manual pages](http://www.cgal.org/Manual/latest/doc_html/installation_manual/contents.html) for more details. (If you want to use CGAL 4.X please use the branch [`CGAL-4.x-branch`](https://github.com/CGAL/cgal-swig-bindings/tree/CGAL-4.X-branch))
+
   * [SWIG](http://www.swig.org) version 2.0 or newer, check-out the [SWIG web site](http://www.swig.org) for more details.
   * [Cmake](http://www.cmake.org) version 2.8 or newer.
   * For compiling the Java bindings, a JDK must be available. One tested is the Sun JDK 6.26.
