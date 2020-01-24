@@ -4,7 +4,7 @@
   * [SWIG](http://www.swig.org) version 2.0 or newer, check-out the [SWIG web site](http://www.swig.org) for more details.
   * [Cmake](http://www.cmake.org) version 2.8 or newer.
   * For compiling the Java bindings, a JDK must be available. One tested is the Sun JDK 6.26.
-  * For compiling the Python bindings, Python development tools must be available. It has been tested with Python 2.6.
+  * For compiling the Python bindings, Python development tools must be available. It has been tested with Python 3.7.
   * CGAL has some optional dependencies as documented [here](https://doc.cgal.org/latest/Manual/installation.html#title23). Right now only `Eigen3` is used by some packages.
 # Step-By-Step Installation Guide #
   1. Check-out the git repository at https://github.com/cgal/cgal-swig-bindings
