@@ -9,7 +9,7 @@
 # Step-By-Step Installation Guide #
   1. Check-out the git repository at https://github.com/cgal/cgal-swig-bindings
   1. cmake configuration:
-    1. Choose between in-source and out-of-source build: An _in-source_ build indicates the fact that the CGAL bindings are compiled from the root of the project (that is to say from `CGAL_BINDINGS_ROOT`). In that case all temporary files are generated in the source tree. This prevents building the cgal bindings with different compiler options for example. An _out-of-source_ build indicates the fact that the CGAL bindings are compiled from a dedicated directory (for example `CGAL_BINDINGS_ROOT/build/CGAL-3.9_release`). This type of build allows several different builds.
+    1. Choose between in-source and out-of-source build: An _in-source_ build indicates the fact that the CGAL bindings are compiled from the root of the project (that is to say from `CGAL_BINDINGS_ROOT`). In that case all temporary files are generated in the source tree. This prevents building the cgal bindings with different compiler options for example. An _out-of-source_ build indicates the fact that the CGAL bindings are compiled from a dedicated directory (for example `CGAL_BINDINGS_ROOT/build/CGAL-5.0_release`). This type of build allows several different builds.
     1. cmake options:
     * `CGAL\_DIR`: Path to the file CGALConfig.cmake created when installing/compiling CGAL. For Debian and Ubuntu packages, it is `/usr/lib/CGAL` for example.
     * `BUILD_JAVA = [ON/OFF]`: States whether Java bindings should be generated. The default value is `ON`.
@@ -23,8 +23,8 @@
 ```
 > git clone https://github.com/cgal/cgal-swig-bindings
 > cd cgal-swig-bindings
-> mkdir build/CGAL-3.9_release -p
-> cd build/CGAL-3.9_release
+> mkdir build/CGAL-5.0_release -p
+> cd build/CGAL-5.0_release
 > cmake -DCGAL_DIR=/usr/lib/CGAL -DBUILD_PYTHON=OFF -DJAVA_OUTDIR_PREFIX=../../examples/java ../..
 > make -j 4
 > cd ../../examples/java
