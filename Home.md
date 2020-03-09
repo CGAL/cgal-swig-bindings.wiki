@@ -15,9 +15,9 @@ A collection of documentation pages you can find on the wiki:
     * [How Packages are Organized](Package_organization)
     * [How to Define New Packages](User_package)
 
-This project is distributed under the [Boost Software License, Version 1.0](http://www.boost.org/LICENSE_1_0.txt). Note that you need to comply with the [license](http://www.cgal.org/license.html) of CGAL for any usage of the bindings.
+This project is distributed under the GNU GPL version 3 or later.
 
-This project is developed by [GeometryFactory](http://www.geometryfactory.com) and is supported by [Total](http://www.total.com) SA.
+This project is developed by [GeometryFactory](http://www.geometryfactory.com) and was initially supported by [Total](http://www.total.com) SA.
 
 [![](http://wiki.cgal-bindings.googlecode.com/git/lg_total.png)](http://www.total.com)
 [![](http://wiki.cgal-bindings.googlecode.com/git/lg_gf.png)](http://www.geometryfactory.com)
