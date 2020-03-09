@@ -19,8 +19,4 @@ This project is distributed under the GNU GPL version 3 or later.
 
 This project is developed by [GeometryFactory](http://www.geometryfactory.com) and was initially supported by [Total](http://www.total.com) SA.
 
-[![](http://wiki.cgal-bindings.googlecode.com/git/lg_total.png)](http://www.total.com)
-[![](http://wiki.cgal-bindings.googlecode.com/git/lg_gf.png)](http://www.geometryfactory.com)
-
-
 
