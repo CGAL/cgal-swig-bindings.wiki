@@ -17,6 +17,6 @@ A collection of documentation pages you can find on the wiki:
 
 This project is distributed under the GNU GPL version 3 or later.
 
-This project is developed by [GeometryFactory](http://www.geometryfactory.com) and was initially supported by [Total](http://www.total.com) SA.
+This project is developed by [GeometryFactory](http://www.geometryfactory.com) and initial developments has been supported by [Total](http://www.total.com) SA.
 
 
