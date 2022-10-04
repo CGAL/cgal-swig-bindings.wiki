@@ -25,3 +25,4 @@ Currently we provide wrappers for the following CGAL packages:
   * [Polygon Mesh Processing](http://doc.cgal.org/latest/Polygon_mesh_processing)
   * [2D Polyline Simplification](http://doc.cgal.org/latest/Polyline_simplification_2)
   * [Advancing Front Surface Reconstruction](http://doc.cgal.org/latest/Advancing_front_surface_reconstruction) (only the main [function](http://doc.cgal.org/4.8/Advancing_front_surface_reconstruction/group__PkgAdvancingFrontSurfaceReconstruction.html#gaa2b1f41291920247fd5c6ef7c09f70a4) is wrapped)
+* [3D Alpha Wrapping](https://doc.cgal.org/latest/Alpha_wrap_3)
